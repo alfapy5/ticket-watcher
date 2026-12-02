@@ -1,11 +1,5 @@
 {
  "games": {
-  "basketball-2026-12-01": {
-   "alerted": [
-    "983d002922131ba9"
-   ],
-   "mins": {}
-  },
   "basketball-2026-12-12": {
    "alerted": [],
    "mins": {}
@@ -32,10 +26,11 @@
     "7caa05e2fb9276f1",
     "cce6b058fe43c457",
     "f17f211aeef14a6f",
-    "950975ef3dc4cf66"
+    "950975ef3dc4cf66",
+    "a90e0260f9d6c276"
    ],
    "mins": {
-    "maizetix": 9000
+    "maizetix": 8500
    }
   },
   "hockey-2026-12-05": {
@@ -64,7 +59,7 @@
     "c67994f541b2b368"
    ],
    "mins": {
-    "maizetix": 9499
+    "maizetix": 9400
    }
   }
  },

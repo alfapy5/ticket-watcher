@@ -39,9 +39,7 @@
     "8fb1101cd9399bd9",
     "90e0e7b0d29b9027"
    ],
-   "mins": {
-    "maizetix": 7000
-   }
+   "mins": {}
   },
   "hockey-2026-12-05": {
    "alerted": [
@@ -83,7 +81,7 @@
     "948ae8ebc25edf2d"
    ],
    "mins": {
-    "maizetix": 8000
+    "maizetix": 8999
    }
   }
  },

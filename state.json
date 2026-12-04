@@ -37,7 +37,7 @@
     "1e5e95ec543e8e6f"
    ],
    "mins": {
-    "maizetix": 8000
+    "maizetix": 7999
    }
   },
   "hockey-2026-12-05": {
@@ -71,10 +71,11 @@
     "ae2c08bb6efe53bc",
     "bd94cd34cca58faf",
     "8a940788da9d5a7d",
-    "3fab7842406e3297"
+    "3fab7842406e3297",
+    "cc978e0f424a50f4"
    ],
    "mins": {
-    "maizetix": 9500
+    "maizetix": 8800
    }
   }
  },

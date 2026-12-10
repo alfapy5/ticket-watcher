@@ -1,8 +1,12 @@
 {
  "games": {
   "basketball-2026-12-12": {
-   "alerted": [],
-   "mins": {}
+   "alerted": [
+    "89b8c464931f3c9d"
+   ],
+   "mins": {
+    "maizetix": 490
+   }
   }
  },
  "sources": {
